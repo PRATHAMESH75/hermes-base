@@ -1,23 +1,75 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-30T15:40:51Z",
- "snapshotGeneratedAt": "2026-11-30T15:40:51Z",
+ "generatedAt": "2026-12-01T02:26:35Z",
+ "snapshotGeneratedAt": "2026-12-01T02:26:35Z",
  "repo": "NousResearch/hermes-agent",
  "author": "PRATHAMESH75",
- "upstreamMainSha": "3262199066ca1137896b3f09aca5bf8ff919e8d7",
+ "upstreamMainSha": "68a579f098e57b22e4b7d768735af81cd8246059",
  "capacity": {
   "open": 5,
   "cap": 5,
   "free": 0
  },
  "counts": {
-  "actionable": 1,
-  "listed": 1,
-  "waiting": 4,
+  "actionable": 3,
+  "listed": 3,
+  "waiting": 2,
   "parked": 0,
   "needsHuman": 0
  },
  "items": [
+  {
+   "pr": 139312,
+   "title": "fix(process): derive XDG_RUNTIME_DIR even when the session bus is absent",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/139312",
+   "issue": null,
+   "headSha": "c228994",
+   "updated": "2026-11-01T22:59:44Z",
+   "ageDays": 46,
+   "state": "conflicting",
+   "priority": 0,
+   "suggestedAction": "rebase",
+   "actionable": true,
+   "needsHuman": false,
+   "reasons": [
+    {
+     "kind": "conflicting",
+     "detail": "Conflicts with main; rebase it."
+    }
+   ],
+   "evidence": {
+    "merge": "dirty",
+    "failingChecks": [],
+    "checksRan": false
+   },
+   "lastBotAction": null
+  },
+  {
+   "pr": 159705,
+   "title": "fix(delegate): scope subagent credential leases to the child's model",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/159705",
+   "issue": null,
+   "headSha": "ada0fec",
+   "updated": "2026-11-24T16:48:57Z",
+   "ageDays": 6,
+   "state": "conflicting",
+   "priority": 0,
+   "suggestedAction": "rebase",
+   "actionable": true,
+   "needsHuman": false,
+   "reasons": [
+    {
+     "kind": "conflicting",
+     "detail": "Conflicts with main; rebase it."
+    }
+   ],
+   "evidence": {
+    "merge": "dirty",
+    "failingChecks": [],
+    "checksRan": false
+   },
+   "lastBotAction": null
+  },
   {
    "pr": 139090,
    "title": "fix(bedrock): strip top-level oneOf/allOf/anyOf from Converse tool inputSchema",
