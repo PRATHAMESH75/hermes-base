@@ -1,0 +1,1 @@
+{"day": "2026-12-01", "events": [{"at": "2026-12-01T19:47:12Z", "who": "yoniebans", "pr": 159704, "kind": "review", "text": "No blocking findings at b41acfdb69: the fix holds on the path the issue reports. CI has not run on this head yet. One non-blocking follow-up below. The fix does what #148047 needs. I compressed a session, reopened the parent, closed and\u2026"}]}
