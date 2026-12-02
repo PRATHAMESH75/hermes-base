@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-01T21:24:56Z",
- "snapshotGeneratedAt": "2026-12-01T21:24:56Z",
+ "generatedAt": "2026-12-02T17:34:51Z",
+ "snapshotGeneratedAt": "2026-12-02T17:34:51Z",
  "repo": "NousResearch/hermes-agent",
  "author": "PRATHAMESH75",
- "upstreamMainSha": "3ec3fd7d041333ef3855e0b77a7afe1d8ba7724d",
+ "upstreamMainSha": "672a94b371df73745f387e44c1b6c0f1af48acec",
  "capacity": {
   "open": 5,
   "cap": 5,
@@ -51,7 +51,7 @@
    "issue": null,
    "headSha": "ada0fec",
    "updated": "2026-11-24T16:48:57Z",
-   "ageDays": 7,
+   "ageDays": 8,
    "state": "conflicting",
    "priority": 0,
    "suggestedAction": "rebase",
@@ -77,7 +77,7 @@
    "issue": null,
    "headSha": "606548c",
    "updated": "2026-11-24T08:03:21Z",
-   "ageDays": 47,
+   "ageDays": 48,
    "state": "reply_owed",
    "priority": 1,
    "suggestedAction": "reply",
@@ -99,33 +99,29 @@
     "checksRan": false
    },
    "lastBotAction": null,
-   "wokenBy": "upstream main touched agent/bedrock_adapter.py (87aebdf698)"
+   "wokenBy": "upstream main touched agent/bedrock_adapter.py (e221bfe2a1)"
   },
   {
-   "pr": 159704,
-   "title": "fix(persistence): reopening a compressed parent keeps its lineage stamp",
-   "url": "https://github.com/NousResearch/hermes-agent/pull/159704",
+   "pr": 138885,
+   "title": "fix(memory-setup): keep structured schema defaults typed when accepted",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/138885",
    "issue": null,
-   "headSha": "b41acfd",
-   "updated": "2026-12-01T19:47:12Z",
-   "ageDays": 7,
-   "state": "reply_owed",
-   "priority": 1,
-   "suggestedAction": "reply",
+   "headSha": "5c609ca",
+   "updated": "2026-10-31T17:50:05Z",
+   "ageDays": 48,
+   "state": "merge_unknown",
+   "priority": 2,
+   "suggestedAction": "recheck_merge",
    "actionable": true,
    "needsHuman": false,
    "reasons": [
     {
-     "kind": "reply_owed",
-     "who": "yoniebans",
-     "trust": "substantive",
-     "at": "2026-12-01T19:47:12Z",
-     "excerpt": "No blocking findings at b41acfdb69: the fix holds on the path the issue reports. CI has not run on this head yet. One non-blocking follow-up below. The fix does what 148047 needs. I compressed a\u2026",
-     "url": "https://github.com/NousResearch/hermes-agent/pull/159704#pullrequestreview-6138788182"
+     "kind": "merge_unknown",
+     "detail": "GitHub has not computed mergeability yet."
     }
    ],
    "evidence": {
-    "merge": "blocked",
+    "merge": "unknown",
     "failingChecks": [],
     "checksRan": false
    },
