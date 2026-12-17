@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T19:08:09Z",
- "snapshotGeneratedAt": "2026-12-17T19:08:09Z",
+ "generatedAt": "2026-12-17T22:53:09Z",
+ "snapshotGeneratedAt": "2026-12-17T22:53:09Z",
  "repo": "NousResearch/hermes-agent",
  "author": "PRATHAMESH75",
- "upstreamMainSha": "bdec71028897427c0ac284bfadabf0449737725c",
+ "upstreamMainSha": "58d57a51c6e9461d069ef0ae1e6d8cc85a862dd0",
  "capacity": {
   "open": 5,
   "cap": 5,
