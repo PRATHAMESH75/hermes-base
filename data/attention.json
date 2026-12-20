@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T01:09:01Z",
- "snapshotGeneratedAt": "2026-12-20T01:09:01Z",
+ "generatedAt": "2026-12-20T06:31:37Z",
+ "snapshotGeneratedAt": "2026-12-20T06:31:37Z",
  "repo": "NousResearch/hermes-agent",
  "author": "PRATHAMESH75",
- "upstreamMainSha": "98bed1c3bc8191beb32c3b0373f823d86ed593e3",
+ "upstreamMainSha": "fba50117bf94b0a9cb5c77c3fa485d998829fb64",
  "capacity": {
   "open": 5,
   "cap": 5,
@@ -25,7 +25,7 @@
    "issue": null,
    "headSha": "5c609ca",
    "updated": "2026-10-31T17:50:05Z",
-   "ageDays": 65,
+   "ageDays": 66,
    "state": "conflicting",
    "priority": 0,
    "suggestedAction": "rebase",
