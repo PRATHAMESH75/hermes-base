@@ -1,0 +1,1 @@
+{"day": "2027-01-01", "events": [{"at": "2027-01-01T04:35:11Z", "who": "hermes-sweeper[bot]", "pr": 139090, "kind": "review", "text": "Thanks for preserving the original contribution and adding the conditional-required regression. The Bedrock boundary is still the right place to fix this: agent/bedrock_adapter.py:838 forwards parameters unchanged, and\u2026"}]}
